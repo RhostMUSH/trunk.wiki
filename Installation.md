@@ -40,11 +40,11 @@ Be sure to, at minimum, edit the port and debug_id parameters.  This is the TCP 
 
 When finished, you can choose to allow the script to start your game for you, or not.  If you elect to do more configuration before starting, then you will be able to start the game with:
 
-> *./Startmush*
+> **./Startmush**
 
 Connect to the game as follows:
 
-> *co Wizard Nyctasia*
+> **co Wizard Nyctasia**
 
 
 # tl;dr
