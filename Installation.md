@@ -49,7 +49,9 @@ Connect to the game as follows:
 
 # tl;dr
 For the more experienced, a more concise listing:
-  git clone https://github.com/RhostMUSH/trunk Rhost
-  [mv Rhost <name>]
-  cd Rhost/Server
-  make 
+> **git clone https://github.com/RhostMUSH/trunk Rhost**
+> **[mv Rhost <name>]**
+> **cd Rhost/Server**
+> **make confsource**
+> **./Startmush**
+> **co Wizard Nyctasia** 
