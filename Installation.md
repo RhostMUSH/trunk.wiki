@@ -1,7 +1,6 @@
 # Requirements
 RhostMUSH is a Linux or Unix based server software that runs as a daemon on the host.  In order to build this software, you will need the bare minimum of the ability to run 'make' commands.  Package requirements are as follows:
-* make (compiling the code)
-* openssh (for SSL connection support)
+* glibc and gcc/clang (compiling the code)
 * git (to clone the source and maintain patches)
 
 You will need a stable host and access to open a single port number of your choice on the firewall.  Most games choose a number between 1000 and 9999, by convention.  
