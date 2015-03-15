@@ -32,6 +32,7 @@ This is a menu-driven configuration command that allows you to customize the bui
   * B6 (select 8K for Penn/MUX2/TM3 default, up to 32K.  64K is network intensive)
   * B5 (will be autoselected if you choose 8K or more.  Pick this anyway)
   * B4 (if you have sqlite libraries and wish to use this)
+
 Once you are done making your selections, hit 'r' to begin the compile process to build the codebase.
 
 You will be asked if you wish to edit the configuration text file (game/netrhost.conf), and if yes, it will open an editor for you.  You can read through this file to get an idea of the most commonly changed configuration items, but for advanced users, the conf.h file in the src directory will provide more insight on options.
