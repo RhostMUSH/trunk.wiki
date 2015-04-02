@@ -10,3 +10,7 @@ Explore further, and if you have questions or issues, you can join the developme
 
 > telnet **[iweb.localecho.net 4201](telnet://iweb.localecho.net:4201)**
 
+We also have a sandbox, where everyone who connects is set full Wizard (Immortal) on connect.  This is a great way to learn Rhost without having one of your own to toy with.  This instance will be periodically reinstalled, so do not expect to have anything be persistent, including your login.
+
+> telnet **[rhostmush.com 1066](telnet://rhostmush.com:1066)**
+
