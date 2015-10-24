@@ -26,3 +26,7 @@ Several text editors are in use by coders in the wild, ranging from in-game edit
 
 ###Atom
 The [Atom.io editor](http://atom.io/) is an open source text editor that's modern, approachable, yet hackable to the core — a tool you can customize to do anything but also use productively without ever touching a config file. It is cross-platform, has a built-in package manager (with tons of plug-in packages available), multiple panes, a file system browser, and has built-in git file management.  One nice perk is that Alzie@musoapbox.net has written a syntax highlighting config for Atom, available [https://atom.io/packages/language-mushcode](here).
+
+
+#Submissions
+If you have something to submit to this page and I don't catch it, please submit to me and I will add!
