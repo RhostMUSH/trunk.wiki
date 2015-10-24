@@ -11,6 +11,14 @@ Several MUSH code repositories exist to help a new game get started, but are inv
 
 [Gwen Morse's MUSHCode Repository](http://www.gwen-morse.com/wiki/index.php/Gwen's_MUSHcode_Archive)
 
+[Mu2 Repo for PennMUSH](https://github.com/ccubed/Mu2) - 
+
+[WCNH PennMUSH Codebase](http://www.github.com/tkrajcar/wcnh) - [Announcement thread](http://musoapbox.net/topic/191/wcnh-codebase-pre-made-sci-fi-pennmush-ruby-bridge-and-fully-coded-systems)
+
+###MUX Suites
+
+[Thenomain's MUXCode Repository](https://github.com/thenomain/Mu--Support-Systems) - [Announcement thread](http://musoapbox.net/topic/176/code-crowing-thenomain-edition)
+
 
 
 #Text Editors
