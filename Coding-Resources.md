@@ -8,6 +8,7 @@ Several MUSH code repositories exist to help a new game get started, but are inv
 ###PennMUSH Suites
 
 [Faraday's PennMUSH Code Repository](https://github.com/lynnfaraday/MUSH/tree/master/farasoftcode)
+[Gwen Morse's MUSHCode Repository](http://www.gwen-morse.com/wiki/index.php/Gwen's_MUSHcode_Archive)
 
 
 
