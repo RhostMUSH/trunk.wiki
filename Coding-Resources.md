@@ -3,7 +3,7 @@ Several MUSH code repositories exist to help a new game get started, but are inv
 
 ###Rhost/Penn Suites
 
-[Volund's MUSHCode Repo](https://github.com/volundmush/mushcode)
+[Volund's MUSHCode Repo](https://github.com/volundmush/mushcode) - [Announcement thread](http://musoapbox.net/topic/624/free-softcode-suite-penn-and-rhost)
 
 ###PennMUSH Suites
 
