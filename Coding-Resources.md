@@ -1,3 +1,6 @@
+#Rhost included Compatible Code
+In the Rhost git repository is a list of softcode that can, and some likely should, be installed on any new RhostMUSH.  This will be located off the main directory of your install in the directory [Mushcode](https://github.com/RhostMUSH/trunk/tree/master/Mushcode)
+
 #Public MUSH Code Repositories
 Several MUSH code repositories exist to help a new game get started, but are invaluable for beginning coders to tear into and learn MUSHcode from various styles, origins and backgrounds.  Please give the following repos a look-see and learn where you can.  Some are in active development, and may or may not be happy to hear of enhancements or bugs you can submit.  Bear in mind that some of these resources may be geared toward PennMUSH, which can be adapted to RhostMUSH with (usually) minor changes of function usage.
 
