@@ -20,7 +20,7 @@ RhostMUSH also offers optional linking and library attachments.  For some of the
 * ruby/perl/python/etc (for custom interactive dynamic custom functions with the execscript() feature)
 * libpcre (if you wish to use system pcre libraries instead of the built-in ones)
 
-You will need a stable host and access to open a single port number of your choice on the firewall.  Most games choose a number between 1000 and 9999, by convention.  Please make sure your debug_id matches the port number + 5.  So if your port is 1234, your debug_id will be 12345.  The debug_id is for use in the API daemon that runs Rhost as a container to keep track of heap, stack, and execution location.
+You will need a stable host and access to open a single port number of your choice on the firewall.  Most games choose a number between 1025 and 9999, by convention.  Please make sure your debug_id matches the port number + 5.  So if your port is 1234, your debug_id will be 12345.  The debug_id is for use in the API daemon that runs Rhost as a container to keep track of heap, stack, and execution location.
 
 # Installing
 To begin, you will run the following command in a directory that will house your game:
