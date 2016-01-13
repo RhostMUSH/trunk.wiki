@@ -11,8 +11,12 @@ Explore further, and if you have questions or issues, you can join the developme
 > telnet **[iweb.localecho.net 4201](telnet://iweb.localecho.net:4201)**
 
 You may also, if you wish, access to help online via the web.  We try to keep this updated but it may be a few releases behind.
-* [help](http://rhostmush.com/autohelp/help.html)
-* [wizhelp](http://rhostmush.com/autohelp/wizhelp.html)
+
+Normal help (non-wizard)
+> [help](http://rhostmush.com/autohelp/help.html)
+
+And wizard help
+> [wizhelp](http://rhostmush.com/autohelp/wizhelp.html)
 
 We also have a sandbox, where everyone who connects is set full Wizard (Immortal) on connect.  This is a great way to learn Rhost without having one of your own to toy with.  This instance will be periodically reinstalled, so do not expect to have anything be persistent, including your login.
 
