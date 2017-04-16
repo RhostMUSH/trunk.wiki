@@ -2,7 +2,7 @@
 * Minimum 1G (memory and swap combined) to compile (functions.c is huge)
 * Any Unix flavor should be fine.  Linux, BSD, Mac OSX, Solaris, Tru64, AIX, etc.
 * (BETA ONLY) cygwin under Windows.  It requires the entire base development set and Requirements below.
-* Disk:  100G or more (depending on size of db and how many backups you wish to maintain)
+* Disk:  100 MB or more (depending on size of db and how many backups you wish to maintain)
 * Memory: 12-100M (depending on size of mush and what size buffers you select and packages you include)
 
 # Requirements
