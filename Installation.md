@@ -1,9 +1,9 @@
 # System Requirements
-* Minimum 1G (memory and swap combined) to compile (functions.c is huge)
+* Minimum 1 GB (memory and swap combined) to compile (functions.c is huge)
 * Any Unix flavor should be fine.  Linux, BSD, Mac OSX, Solaris, Tru64, AIX, etc.
 * (BETA ONLY) cygwin under Windows.  It requires the entire base development set and Requirements below.
 * Disk:  100 MB or more (depending on size of db and how many backups you wish to maintain)
-* Memory: 12-100M (depending on size of mush and what size buffers you select and packages you include)
+* Memory: 12-100 MB (depending on size of mush and what size buffers you select and packages you include)
 
 # Requirements
 RhostMUSH is a Linux or Unix based server software that runs as a daemon on the host.  In order to build this software, you will need the bare minimum of the ability to run 'make' commands.  Package requirements are as follows:
