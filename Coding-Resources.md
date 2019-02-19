@@ -28,7 +28,7 @@ Several MUSH code repositories exist to help a new game get started, but are inv
 Several text editors are in use by coders in the wild, ranging from in-game editing, all the way to git-backed repositories with formatting.  The document styles vary from coder to coder, and we are unaware of any sort of standard.  However, a good text editor is the bread and butter of a MUSH Coder.  So here are a few recommendations.
 
 ### Atom
-The [Atom.io editor](http://atom.io/) is an open source text editor that's modern, approachable, yet hackable to the core — a tool you can customize to do anything but also use productively without ever touching a config file. It is cross-platform, has a built-in package manager (with tons of plug-in packages available), multiple panes, a file system browser, and has built-in git file management.  One nice perk is that Alzie@musoapbox.net has written a syntax highlighting config for Atom, available [https://atom.io/packages/language-mushcode](here).
+The [Atom.io editor](http://atom.io/) is an open source text editor that's modern, approachable, yet hackable to the core — a tool you can customize to do anything but also use productively without ever touching a config file. It is cross-platform, has a built-in package manager (with tons of plug-in packages available), multiple panes, a file system browser, and has built-in git file management.  One nice perk is that Alzie@musoapbox.net has written a syntax highlighting config for Atom, available [here](https://atom.io/packages/language-mushcode).
 
 
 # Submissions
