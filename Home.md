@@ -33,31 +33,31 @@ These are our base suggestions.  Read with a grain of salt.
 
 ## Clients for Unix
 ### Tinyfugue
-> [tinyfugue](https://github.com/ingwarsw/tinyfugue)
+> [tinyfugue](https://github.com/ingwarsw/tinyfugue) -- Test based (CLI) client.  Great for consoles/Xterms
 
 ## Clients for MS Windows
 ### MUSHClient
-> [mushclient](http://www.gammon.com.au/mushclient/)
+> [mushclient](http://www.gammon.com.au/mushclient/) -- Graphical (GUI) client.  No longer supported.
 ### ZMud
-> [zmud](http://www.zuggsoft.com/page.php?file=zmud/zmudinfo.htm)
+> [zmud](http://www.zuggsoft.com/page.php?file=zmud/zmudinfo.htm) -- Graphical (GUI) client.
 ### CMud
-> [cmud](http://www.zuggsoft.com/index.php)
+> [cmud](http://www.zuggsoft.com/index.php) -- Graphical (GUI) client.
 
 ## Clients for MAC
 ### Atlantis
-> [atlantis](http://www.riverdark.net/atlantis/)
+> [atlantis](http://www.riverdark.net/atlantis/) -- Graphical (GUI) client.
 
 ## Clients for Android
 ### Blowtorch
-> [blowtorch](https://play.google.com/store/apps/details?id=com.happygoatstudios.bt&hl=en_US)
+> [blowtorch](https://play.google.com/store/apps/details?id=com.happygoatstudios.bt&hl=en_US)  -- Graphical (GUI) client.
 
 ## Clients for iPhone
 ### Mudrammer
-> [mudrammer](https://apps.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072)
+> [mudrammer](https://apps.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072) -- Graphical (GUI) client.
 
 ## Multi-OS
 ### Mudlet
-> [mudlet](https://www.mudlet.org/)
+> [mudlet](https://www.mudlet.org/) -- Graphical (GUI) client.  More MUD oriented.
 ### Potato
 ## Potato
-> [potato](https://github.com/potatomushclient/potato)
+> [potato](https://github.com/potatomushclient/potato) -- Graphical (GUI) client.  More MUSH oriented.
