@@ -8,7 +8,7 @@ Rhost is designed from the ground up to have security in mind.  It is heavily pr
 
 Explore further, and if you have questions or issues, you can join the development site at: 
 
-> telnet **[iweb.localecho.net 4201](telnet://iweb.localecho.net:4201)**
+> telnet **[rhostdev.mushpark.com 4201](telnet://rhostdev.mushpark.com:4201)**
 
 You may also, if you wish, access to help online via the web.  We try to keep this updated but it may be a few releases behind.
 
