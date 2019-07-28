@@ -12,13 +12,52 @@ Explore further, and if you have questions or issues, you can join the developme
 
 You may also, if you wish, access to help online via the web.  We try to keep this updated but it may be a few releases behind.
 
-Normal help (non-wizard)
+### Normal help (non-wizard)
 > [help](http://rhostmush.com/autohelp/help.html)
 
-And wizard help
+### And wizard help
 > [wizhelp](http://rhostmush.com/autohelp/wizhelp.html)
 
 We also have a sandbox, where everyone who connects is set full Wizard (Immortal) on connect.  This is a great way to learn Rhost without having one of your own to toy with.  This instance will be periodically reinstalled, so do not expect to have anything be persistent, including your login.
 
+### RhostMUSH Sandbox Testing
 > telnet **[rhostmush.com 1066](telnet://rhostmush.com:1066)**
 
+# MUSH/MUD Clients
+The following clients are suggested for Mushing purposes
+
+You can find information on available clients and what each offers.
+> [client comparisons](https://en.wikipedia.org/wiki/Comparison_of_MUD_clients)
+
+These are our base suggestions.  Read with a grain of salt.
+
+## Clients for Unix
+### Tinyfugue
+> [tinyfugue](https://github.com/ingwarsw/tinyfugue)
+
+## Clients for MS Windows
+### MUSHClient
+> [mushclient](http://www.gammon.com.au/mushclient/)
+### ZMud
+> [zmud](http://www.zuggsoft.com/page.php?file=zmud/zmudinfo.htm)
+### CMud
+> [cmud](http://www.zuggsoft.com/index.php)
+
+## Clients for MAC
+### Atlantis
+> [atlantis](http://www.riverdark.net/atlantis/)
+
+## Clients for Android
+### Blowtorch
+> [blowtorch](https://play.google.com/store/apps/details?id=com.happygoatstudios.bt&hl=en_US)
+
+## Clients for iPhone
+### Mudrammer
+> [mudrammer](https://apps.apple.com/us/app/mudrammer-a-modern-mud-client/id597157072)
+
+## Multi-OS
+### Mudlet
+> [mudlet](https://www.mudlet.org/)
+### Potato
+## Potato
+> [potato](https://github.com/potatomushclient/potato)
