@@ -1,3 +1,12 @@
+# Base Installation
+There is an ansible playbook now available that you may use to install RhostMUSH.  It will do everything for you.
+You must have ansible installed on the server to run the playbook.
+
+To use, just type:
+                 ansible-playbook rhostinstall.yml
+
+You only need the yml file to automatically pull down and install, configure, and launch RhostMUSH.
+
 # RhostMUSH Server
 
 Welcome to the new home for the RhostMUSH Server project.  Here, you will find not only the source code for arguably the best MUSH server around, but also repositories for submitted softcode and guides on getting started with your own game project.
