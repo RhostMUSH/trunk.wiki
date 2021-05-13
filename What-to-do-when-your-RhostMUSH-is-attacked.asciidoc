@@ -24,6 +24,7 @@ The second example forbids the site from connecting after 3 connects have alread
 Both options are available for all site parameters.
 
 > Site related config parameters
+
    forbid_site -- forbid site from connecting
    register_site -- disallow player creation from site (set to 0.0.0.0 0.0.0.0 to disable player creation entirely)
    suspect_site -- set site suspect
