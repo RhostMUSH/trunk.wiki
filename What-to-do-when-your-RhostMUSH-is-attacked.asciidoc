@@ -4,6 +4,7 @@ RhostMUSH is an combination of, well, everything. And because of the flexibility
 
 Rhost allows two ways for site restrictions.
 ### Site Restrictions
+
 ---
 @admin PARAM=SITE IP
 @admin PARAM2=WILDCARDHOST
