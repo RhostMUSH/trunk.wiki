@@ -3,9 +3,10 @@
 RhostMUSH is an combination of, well, everything. And because of the flexibility and customizations, can be daunting, but here we go:
 
 Rhost allows two ways for site restrictions.
-Site Restrictions
-        @admin PARAM=SITE IP
-        @admin PARAM2=WILDCARDHOST
+### Site Restrictions
+
+> @admin PARAM=SITE IP
+> @admin PARAM2=WILDCARDHOST
 
 NOTE: Since Rhost 3.2.4p13 Rhost allows CIDR notation (/24 instead of 255.255.255.0)
 
