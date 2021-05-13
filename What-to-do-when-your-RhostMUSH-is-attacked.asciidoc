@@ -69,6 +69,7 @@ In netrhost.conf file:
 * function_invocation_limit 2500
 
 Suggested config parameters:
+
 * authenticate -- toggle to specify authentication (AUTH) lookups
 * max_players -- max players allowed to connect to the mush at any time. The default for this is 40 less than the current maximum allowed based on * server specifications to avoid DoS/DDoS. This ceiling is impossible to go past.
 * cpu_secure_lvl -- define how the mush will treat those who hit the CPU limit. 0 is just stop 1 is halt the owner, 2 sets FUBAR, 3 sets NOCONNECT and boots, 4 does all of 3 and sets register, 5 does all of 3 and sets forbid
