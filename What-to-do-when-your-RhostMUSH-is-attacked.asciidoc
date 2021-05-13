@@ -1,4 +1,5 @@
--- Overview --
+Overview
+
 RhostMUSH is an combination of, well, everything. And because of the flexibility and customizations, can be daunting, but here we go:
 
 Rhost allows two ways for site restrictions.
@@ -8,7 +9,7 @@ Site Restrictions
 
 NOTE: Since Rhost 3.2.4p13 Rhost allows CIDR notation (/24 instead of 255.255.255.0)
 
-*** Site Restrictions
+Site Restrictions
 The first method:
 Example:
 
@@ -51,7 +52,7 @@ Second example adds buttclown.com and forbids after 3 connections.
 * noguest_host -- stop guests from connection
 * nobroadcast_host -- stop site monitor chatter for site (still logs)
 
-*** Special Site Restrictions
+Special Site Restrictions
 The following specific other options are useful for site restrictions:
 * @goodsite -- attribute to set on target player to specify what wildcard IP's -are- allowed to connect from (IP only, no hostname)
 * @badsite -- attribute to set on target to specify what wildcard IP's are not allowed to connect from (IP only, no hostname)
@@ -61,7 +62,7 @@ Examples:
 * @goodsite #1=127.0.0.1
 * @badsite *twink=12.12.20.*
 
-*** Config Parameters
+Config Parameters
 And now, the configuration list of hell:
 Examples:
 Ingame:
@@ -143,7 +144,7 @@ Suggested config parameters:
 * toggle_access_type -- typecast permission on toggles
 * proxy_checker -- set permission restriction level on dynamic proxy detection. Please note, use this sparringly and only if you absolutely have to. The Good news: this will detect most proxies, most of the time. It does this by scanning and comparing the MTUand MSS values and scraping the TCP header for overhead. most proxies require this padding to actually, well, proxy the information out. This means that MSS and MTU values will almost always be a different size for anyone and anything that uses a proxy. Now, the Bad News. Anyone coming out from a business SOCKS server, Firewall, DMZ, or, well, just coming out of a business will likely be identified by a proxy. You use your android device to mush? That's a proxy as well since the android TCP layer is ontop of a java stack. IPhone? Same beast. Pretty much any mobile device will be seen as a proxy, which is accurate, but likely not the type of people you want to block. Sooo, again, use this sparringly. I suggest enabling it to a level to allow monitoring, and only crank it up to deny if you're being directly attacked.
 
-*** Commands
+Commands
 Special commands to monitor/set security:
 
 * @snoop -- Yup, it exists. This is an optional log or real-time monitor of a player
@@ -165,7 +166,7 @@ Special commands to monitor/set security:
 * @site -- remove site permissions set via @admin foo_site (like forbid_site, suspect_site, etc)
 * @limit -- assign limits (@destroy, user-attribute, or @lfunction) to target player. This has the effect of enabling, disabling, or overriding the global values for max values. so you can use this, for example, to disable a player's ability to set any user-defined attributes requiring them to only use @va-vz, @desc, and so forth.
 
-*** Toggles
+Toggles
 Well, wasn't that fun. Now we get to @toggles and @set flags:
 
 Example:
@@ -180,7 +181,8 @@ Toggles:
 * MAIL_LOCKDOWN -- stop wizards from being able to see other people's mail.
 * MONITOR/MONITOR_AREG/MONITOR_SITE/MONITOR_CPU/MONITOR_VLIMIT/MONITOR_etcetc -- drilldown of all the in-game broadcasts for most of the built-in game RhostMUSH monitoring. CPU overloads, attribute caps being reached, success/failed connect attempts, and so forth. Ergo, day to day monitoring needs. The MONITOR foo in Rhost is very beefy, so please refer to the wizhelp on all the MONITOR @toggles for more information.
 
-*** Flags
+Flags:
+
 Example:
 
 * @set *player=slave
