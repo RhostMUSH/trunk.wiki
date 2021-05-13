@@ -11,27 +11,28 @@ Rhost allows two ways for site restrictions.
 
 NOTE: Since Rhost 3.2.4p13 Rhost allows CIDR notation (/24 instead of 255.255.255.0)
 
-Site Restrictions
-The first method:
-Example:
+#### The first method:
 
-* @admin forbid_site=12.12.20.0 255.255.255.0
-* @admin forbid_site=12.12.20.0 255.255.255.0 3
-* @admin forbid_site=12.12.20.0 /24 3
+   @admin forbid_site=12.12.20.0 255.255.255.0
+   @admin forbid_site=12.12.20.0 255.255.255.0 3
+   @admin forbid_site=12.12.20.0 /24 3
 
 The first example hardforbids the site from connecting.
+
 The second example forbids the site from connecting after 3 connects have already been allowed. This allows connections but stops spamming.
+
 Both options are available for all site parameters.
 
-* forbid_site -- forbid site from connecting
-* register_site -- disallow player creation from site (set to 0.0.0.0 0.0.0.0 to disable player creation entirely)
-* suspect_site -- set site suspect
-* noguest_site -- disallow guest from connecting.
-* noauth_site -- disallow AUTH IDENT lookups
-* noautoreg_site -- disallow site from auto-registration on connect screen
-* passproxy_site -- allow IP to bypass auto-proxy blocking
-* nodns_site -- don't do DNS/RDNS lookups
-* forbidapi_site -- don't allow API connections from site
+> Site related config parameters
+   forbid_site -- forbid site from connecting
+   register_site -- disallow player creation from site (set to 0.0.0.0 0.0.0.0 to disable player creation entirely)
+   suspect_site -- set site suspect
+   noguest_site -- disallow guest from connecting.
+   noauth_site -- disallow AUTH IDENT lookups
+   noautoreg_site -- disallow site from auto-registration on connect screen
+   passproxy_site -- allow IP to bypass auto-proxy blocking
+   nodns_site -- don't do DNS/RDNS lookups
+   forbidapi_site -- don't allow API connections from site
 
 For the second method we have: (wildcards optional)
 Examples:
