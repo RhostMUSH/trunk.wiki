@@ -8,6 +8,8 @@ Several MUSH code repositories exist to help a new game get started, but are inv
 
 [Volund's MUSHCode Repo](https://github.com/volundmush/mushcode) - [Announcement thread](http://musoapbox.net/topic/624/free-softcode-suite-penn-and-rhost)
 
+[Thenomain's RhostCode Repository](https://github.com/thenomain/Rhost-Support-Systems) 
+
 ### PennMUSH Suites
 
 [Faraday's PennMUSH Code Repository](https://github.com/lynnfaraday/MUSH/tree/master/farasoftcode)
