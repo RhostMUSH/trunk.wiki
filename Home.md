@@ -35,9 +35,6 @@ We also have a sandbox, where everyone who connects is set full Wizard (Immortal
 # MUSH/MUD Clients
 The following clients are suggested for Mushing purposes
 
-You can find information on available clients and what each offers.
-> [client comparisons](https://en.wikipedia.org/wiki/Comparison_of_MUD_clients)
-
 These are our base suggestions.  Read with a grain of salt.
 
 ## Clients for Unix
