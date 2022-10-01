@@ -48,6 +48,8 @@ These are our base suggestions.  Read with a grain of salt.
 > [zmud](http://www.zuggsoft.com/page.php?file=zmud/zmudinfo.htm) -- Graphical (GUI) client.
 ### CMud
 > [cmud](http://www.zuggsoft.com/index.php) -- Graphical (GUI) client.
+### BeipMU
+> [BeipMU](https://beipdev.github.io/BeipMU/) -- Graphical (GUI) client.  Highly customized, constantly supported.
 
 ## Clients for MAC
 ### Atlantis
